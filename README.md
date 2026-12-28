@@ -2,7 +2,7 @@
 
 See `docs/freight-rate-ml-assessment-1-.pdf` for the assessment instructions.
 
-**Report:** [Freight Rate Prediction — Assessment Report](https://docs.google.com/document/d/1crVkMAp5sBunZOelIWn7c7LfFLFblCXVrGAApVxjHig/edit?usp=sharing)  
+**Report:** [Freight Rate Prediction — Assessment Report](https://docs.google.com/document/d/1crVkMAp5sBunZOelIWn7c7LfFLFblCXVrGAApVxjHig/edit?usp=sharing)
 
 ## What to do
 
