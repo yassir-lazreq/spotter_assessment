@@ -4,6 +4,8 @@ See `docs/freight-rate-ml-assessment-1-.pdf` for the assessment instructions.
 
 **Report:** [Freight Rate Prediction — Assessment Report](https://docs.google.com/document/d/1crVkMAp5sBunZOelIWn7c7LfFLFblCXVrGAApVxjHig/edit?usp=sharing)
 
+**Loom:** [Freight Rate Prediction — Assessment Walkthrough](https://www.loom.com/share/dd70e97f2a1144f1b11c06868afec95f)
+
 ## What to do
 
 1. Train and validate your model using `data/train-test.csv`.
